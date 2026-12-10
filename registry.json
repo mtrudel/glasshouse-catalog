@@ -59,6 +59,61 @@
       "kind": "nosignal",
       "id": "incense",
       "path": "packages/nosignals/incense"
+    },
+    {
+      "kind": "nosignal",
+      "id": "bokeh",
+      "path": "packages/nosignals/bokeh"
+    },
+    {
+      "kind": "nosignal",
+      "id": "starfield",
+      "path": "packages/nosignals/starfield"
+    },
+    {
+      "kind": "nosignal",
+      "id": "fireworks",
+      "path": "packages/nosignals/fireworks"
+    },
+    {
+      "kind": "nosignal",
+      "id": "harmonograph",
+      "path": "packages/nosignals/harmonograph"
+    },
+    {
+      "kind": "nosignal",
+      "id": "filament",
+      "path": "packages/nosignals/filament"
+    },
+    {
+      "kind": "nosignal",
+      "id": "currents",
+      "path": "packages/nosignals/currents"
+    },
+    {
+      "kind": "nosignal",
+      "id": "veils",
+      "path": "packages/nosignals/veils"
+    },
+    {
+      "kind": "nosignal",
+      "id": "murmuration",
+      "path": "packages/nosignals/murmuration"
+    },
+    {
+      "kind": "nosignal",
+      "id": "vortex",
+      "path": "packages/nosignals/vortex"
+    },
+    {
+      "kind": "nosignal",
+      "id": "neo",
+      "path": "packages/nosignals/neo"
+    },
+    {
+      "kind": "nosignal",
+      "id": "tesseract",
+      "path": "packages/nosignals/tesseract"
     }
   ]
 }
