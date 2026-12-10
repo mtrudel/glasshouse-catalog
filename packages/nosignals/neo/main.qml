@@ -1,6 +1,7 @@
 /*
  * No Signal screen, ported from the Neo screen saver: the root
- * is an Item, not a WebOSWindow, and the level is fixed (100, bright).
+ * is an Item, not a WebOSWindow, and the level is fixed at 0: the look
+ * Glasshouse uses at its default screen saver brightness of 65%.
  *
  * Neo screen saver.
  *
@@ -29,7 +30,7 @@ Item {
     Rectangle { anchors.fill: parent; color: "black"; z: -1 }
 
     // Dim or bright, written in when the screen saver is staged.
-    property int level: 100
+    property int level: 0
 
     // Thirty katakana, then the digits.
     property string glyphs: "アイウエオカキクケコ"

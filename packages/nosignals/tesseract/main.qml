@@ -1,6 +1,7 @@
 /*
  * No Signal screen, ported from the Tesseract screen saver: the root
- * is an Item, not a WebOSWindow, and the level is fixed (100, bright).
+ * is an Item, not a WebOSWindow, and the level is fixed at 0: the look
+ * Glasshouse uses at its default screen saver brightness of 65%.
  *
  * Tesseract screen saver: a four-dimensional cube turning through the fourth
  * dimension, drawn as fine lines of light on black.
@@ -34,7 +35,7 @@ Item {
 
     // Dim or bright, written in when the screen saver is staged. Dim lowers
     // the colours themselves as well as the alpha.
-    property int level: 100
+    property int level: 0
     property real gain: level > 0 ? 1.0 : 0.6
 
     // Seconds, round a six-hour cycle that every period divides.

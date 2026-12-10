@@ -2,7 +2,7 @@
  * Incense No Signal screen, ported from the Incense screen saver.
  *
  * Changes from the screen saver: root is an Item (no Eos.Window), the size
- * comes from the Loader, the level is fixed, and hidesLg keeps LG's
+ * comes from the Loader, the level is fixed (65%), and hidesLg keeps LG's
  * "No Signal" text until the first frame is drawn.
  *
  * Two plumes of colored smoke rise from points that wander slowly over the
@@ -34,8 +34,9 @@ Item {
 
     // Dim or bright: how much light a puff adds each update. The screen
     // saver gets this from Glasshouse; a No Signal screen does not, so it is
-    // fixed here. 0 is dim, any other value is bright.
-    property int level: 100
+    // fixed here at 0, the look Glasshouse uses at its default screen saver
+    // brightness of 65%. Any other value is bright (100%).
+    property int level: 0
     property real strength: level > 0 ? 0.075 : 0.045
 
     property int sources: 2

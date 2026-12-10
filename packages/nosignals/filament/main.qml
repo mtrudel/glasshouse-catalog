@@ -1,6 +1,7 @@
 /*
  * No Signal screen, ported from the Filament screen saver: the root
- * is an Item, not a WebOSWindow, and the level is fixed (100, bright).
+ * is an Item, not a WebOSWindow, and the level is fixed at 0: the look
+ * Glasshouse uses at its default screen saver brightness of 65%.
  *
  * Filament screen saver.
  *
@@ -38,7 +39,7 @@ Item {
     property real unit: win.height / 1080
 
     // Dim or bright, written in when the screen saver is staged.
-    property int level: 100
+    property int level: 0
     // Lines are drawn opaque and set dim or bright by their lightness:
     // translucent ones would double up where each piece overlaps the last.
     property real lightness: level > 0 ? 0.60 : 0.34

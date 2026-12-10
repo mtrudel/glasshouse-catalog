@@ -1,6 +1,7 @@
 /*
  * No Signal screen, ported from the Starfield screen saver: the root
- * is an Item, not a WebOSWindow, and the level is fixed (100, bright).
+ * is an Item, not a WebOSWindow, and the level is fixed at 0: the look
+ * Glasshouse uses at its default screen saver brightness of 65%.
  *
  * Starscape screen saver.
  *
@@ -36,7 +37,7 @@ Item {
     property real unit: win.height / 1080
 
     // Dim or bright, written in when the screen saver is staged.
-    property int level: 100
+    property int level: 0
     property real grow: level > 0 ? 1.50 : 1.0
     property real maxAlpha: level > 0 ? 1.00 : 0.65
     property real midAlpha: level > 0 ? 0.85 : 0.45

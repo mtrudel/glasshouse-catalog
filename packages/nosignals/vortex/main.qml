@@ -1,6 +1,7 @@
 /*
  * No Signal screen, ported from the Vortex screen saver: the root
- * is an Item, not a WebOSWindow, and the level is fixed (100, bright).
+ * is an Item, not a WebOSWindow, and the level is fixed at 0: the look
+ * Glasshouse uses at its default screen saver brightness of 65%.
  *
  * Vortex screen saver.
  *
@@ -36,7 +37,7 @@ Item {
 
     // Dim or bright, written in when the screen saver is staged. Lines are
     // drawn opaque and set dim or bright by their lightness.
-    property int level: 100
+    property int level: 0
     property real lightness: level > 0 ? 0.58 : 0.36
 
     property int funnels: 2
