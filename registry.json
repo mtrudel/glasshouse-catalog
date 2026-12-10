@@ -54,6 +54,11 @@
       "kind": "nosignal",
       "id": "sleepy-cat",
       "path": "packages/nosignals/sleepy-cat"
+    },
+    {
+      "kind": "nosignal",
+      "id": "incense",
+      "path": "packages/nosignals/incense"
     }
   ]
 }
